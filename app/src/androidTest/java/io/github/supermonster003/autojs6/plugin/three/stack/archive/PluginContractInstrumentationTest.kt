@@ -3,6 +3,7 @@
 package io.github.supermonster003.autojs6.plugin.three.stack.archive
 
 import android.content.ComponentName
+import android.content.Context
 import android.content.Intent
 import android.os.Bundle
 import androidx.test.platform.app.InstrumentationRegistry
@@ -21,6 +22,7 @@ import org.junit.Assert.assertNotNull
 import org.junit.Assert.assertTrue
 import org.junit.Test
 import org.junit.runner.RunWith
+import java.util.zip.ZipFile
 
 @RunWith(AndroidJUnit4::class)
 class PluginContractInstrumentationTest {
@@ -32,7 +34,16 @@ class PluginContractInstrumentationTest {
 
         assertEquals(ThreeStackArchivePlugin.ID, info.id)
         assertEquals(ExplorerActionPluginIds.ENGINE, info.engine)
-        assertArrayEquals(ThreeStackArchivePlugin.SUPPORTED_ABIS, info.supportedAbis)
+        // getInfo reports the native ABIs of the APK actually installed: all four for the universal APK, the one ABI for a
+        // single-ABI APK of the same build. The expectation is read from the installed APK files here.
+        // zh-CN: getInfo 报告实际安装的 APK 中的原生 ABI: universal 包为全部四个, 同一构建的单 ABI 分包为那一个. 期望值在这里从已安装的 APK 文件读取.
+        val packagedAbis = installedApkNativeAbis(context)
+        assertTrue(
+            "the installed APK must be the universal APK or a single-ABI APK of this build: $packagedAbis",
+            packagedAbis == ThreeStackArchivePlugin.SUPPORTED_ABIS.toList() ||
+                packagedAbis.size == 1 && packagedAbis.single() in ThreeStackArchivePlugin.SUPPORTED_ABIS,
+        )
+        assertArrayEquals(packagedAbis.toTypedArray(), info.supportedAbis)
         assertEquals(
             ThreeStackArchivePlugin.REQUIRED_HOST_VERSION,
             info.capabilities?.getLong(PluginCapabilityKeys.REQUIRES_HOST_VERSION),
@@ -292,5 +303,20 @@ class PluginContractInstrumentationTest {
         )
         assertTrue(execution.any { it.activityInfo.name == ThreeStackArchivePlugin.ACTIVITY_CLASS_NAME })
         assertTrue(execution.any { it.activityInfo.name == ThreeStackArchivePlugin.CREATE_ACTIVITY_CLASS_NAME })
+    }
+
+    /** The ABI folders of the native libraries (`lib/<abi>/<name>.so`) in the installed base and split APKs, sorted. */
+    private fun installedApkNativeAbis(context: Context): List<String> {
+        val application = context.applicationInfo
+        val apks = listOf(application.sourceDir) + application.splitSourceDirs.orEmpty()
+        return apks.flatMap { path ->
+            ZipFile(path).use { apk ->
+                apk.entries().asSequence()
+                    .map { entry -> entry.name.split('/') }
+                    .filter { parts -> parts.size == 3 && parts[0] == "lib" && parts[2].endsWith(".so") }
+                    .map { parts -> parts[1] }
+                    .toList()
+            }
+        }.distinct().sorted()
     }
 }
