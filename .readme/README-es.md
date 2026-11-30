@@ -131,6 +131,12 @@ La exploración, extracción, creación, modificación, restauración de la vers
 
 ### Notas de la versión
 
+#### v3.1.6
+
+_2026/12/01_
+
+- `Corregido` Cuando la apariencia del plugin no coincidía con la del sistema (por ejemplo, un sistema claro con el plugin siguiendo un AutoJs6 oscuro), un arranque en frío mostraba primero el modo y el idioma del sistema y luego saltaba a los del plugin. Ahora el plugin recuerda el último idioma, modo y color de tema de AutoJs6, así que la primera pantalla de un arranque en frío ya los usa; en Android 12 y posteriores además comunica su apariencia al sistema, así que desde el segundo inicio después de instalarlo la pantalla de inicio también la usa desde el principio (en Android 11 y anteriores la pantalla de inicio sigue al sistema)
+
 #### v3.1.5
 
 _2026/11/22_
@@ -145,12 +151,6 @@ _2026/11/20_
 - `Mejorado` Se reescribieron las instrucciones del Centro de plugins en cinco partes: primeros pasos, funciones principales, uso en scripts, requisitos y preguntas frecuentes
 - `Dependencia` Se añadió Jetpack Compose BOM 2026.09.00 (página Historial de versiones)
 - `Dependencia` Se actualizaron los plugins de compilación compartidos versión 1.9.0 -> 1.9.7
-
-#### v3.1.3
-
-_2026/11/16_
-
-- `Corregido` Los ajustes de apariencia indicaban que AutoJs6 no estaba disponible aunque estuviera instalado y habilitado, lo que impedía seguir su idioma, modo nocturno y color del tema
 
 ##### Historial completo
 

@@ -131,6 +131,12 @@ Native browsing, extraction, creation, archive mutation, previous-version restor
 
 ### Release notes
 
+#### v3.1.6
+
+_2026/12/01_
+
+- `Fixed` When the plugin appearance differs from the system (for example a light system with the plugin following a dark AutoJs6), a cold start first showed the system's night mode and language and then jumped to the plugin's. The plugin now remembers the last AutoJs6 language, night mode and theme color, so the first screen of a cold start already uses them; on Android 12 and later it also tells the system its appearance, so from the second start after installation the splash screen uses it right away too (on Android 11 and earlier the splash screen still follows the system)
+
 #### v3.1.5
 
 _2026/11/22_
@@ -145,12 +151,6 @@ _2026/11/20_
 - `Improved` Rewrote the instructions shown in Plugin center in five parts: getting started, main features, using it in scripts, requirements and FAQ
 - `Dependency` Added Jetpack Compose BOM 2026.09.00 (release history page)
 - `Dependency` Upgraded shared build plugins version 1.9.0 -> 1.9.7
-
-#### v3.1.3
-
-_2026/11/16_
-
-- `Fixed` Appearance settings reported AutoJs6 as unavailable even when installed and enabled, preventing its language, night mode and theme color from being followed
 
 ##### Full history
 
