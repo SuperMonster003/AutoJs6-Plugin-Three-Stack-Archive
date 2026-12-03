@@ -65,4 +65,4 @@ El cifrado ZIP y 7Z protege el contenido de los archivos, pero sus nombres sigue
 
 Abre un ZIP dividido estándar desde su `.zip` final, un conjunto WinRAR desde su primer `partN.rar` y un conjunto numerado desde su archivo `.001`; todos los volúmenes deben estar en la misma carpeta.
 
-Todos los parámetros y resultados de las herramientas de plugin se describen en [Documentación de AutoJs6 > Plugins](https://docs.autojs6.com/#/plugins); más información en la [página del proyecto](https://github.com/SuperMonster003/AutoJs6-Plugin-Three-Stack-Archive).
+Todos los parámetros y resultados de las herramientas de plugin se describen en [Documentación de AutoJs6 > Plugins](https://supermonster003.github.io/AutoJs6-Documentation/#/plugins); más información en la [página del proyecto](https://github.com/SuperMonster003/AutoJs6-Plugin-Three-Stack-Archive).

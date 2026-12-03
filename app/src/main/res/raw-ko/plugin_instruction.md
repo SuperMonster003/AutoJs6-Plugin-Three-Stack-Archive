@@ -65,4 +65,4 @@ ZIP과 7Z 암호화는 파일 내용을 보호하며, 압축 파일 안의 파�
 
 표준 분할 ZIP은 마지막 `.zip`에서, WinRAR 세트는 첫 번째 `partN.rar`에서, 번호가 붙은 세트는 `.001` 파일에서 엽니다. 모든 볼륨은 같은 폴더에 있어야 합니다.
 
-플러그인 도구의 모든 매개변수와 반환값은 [AutoJs6 문서 > 플러그인](https://docs.autojs6.com/#/plugins)을, 기타 정보는 [프로젝트 페이지](https://github.com/SuperMonster003/AutoJs6-Plugin-Three-Stack-Archive)를 참고하세요.
+플러그인 도구의 모든 매개변수와 반환값은 [AutoJs6 문서 > 플러그인](https://supermonster003.github.io/AutoJs6-Documentation/#/plugins)을, 기타 정보는 [프로젝트 페이지](https://github.com/SuperMonster003/AutoJs6-Plugin-Three-Stack-Archive)를 참고하세요.

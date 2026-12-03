@@ -65,4 +65,4 @@ ZIP と 7Z の暗号化で保護されるのはファイルの内容で, アー�
 
 標準の分割 ZIP は最後の `.zip` から, WinRAR のセットは最初の `partN.rar` から, 番号付きのセットは `.001` ファイルから開きます. すべてのボリュームを同じフォルダーに置く必要があります.
 
-プラグインツールのすべての引数と戻り値は [AutoJs6 ドキュメント > プラグイン](https://docs.autojs6.com/#/plugins) を, その他の情報は [プロジェクトページ](https://github.com/SuperMonster003/AutoJs6-Plugin-Three-Stack-Archive) を参照してください.
+プラグインツールのすべての引数と戻り値は [AutoJs6 ドキュメント > プラグイン](https://supermonster003.github.io/AutoJs6-Documentation/#/plugins) を, その他の情報は [プロジェクトページ](https://github.com/SuperMonster003/AutoJs6-Plugin-Three-Stack-Archive) を参照してください.

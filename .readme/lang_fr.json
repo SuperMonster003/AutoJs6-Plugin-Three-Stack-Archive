@@ -159,5 +159,5 @@
       "a": "Ouvrez un ZIP découpé standard depuis son `.zip` final, un ensemble WinRAR depuis son premier `partN.rar` et un ensemble numéroté depuis son fichier `.001`; tous les volumes doivent se trouver dans le même dossier."
     }
   ],
-  "instruction_p_more": "Tous les paramètres et résultats des outils de plugin sont décrits dans [Documentation AutoJs6 > Plugins](https://docs.autojs6.com/#/plugins); plus d'informations sur la [page du projet]({{ repo_url }})."
+  "instruction_p_more": "Tous les paramètres et résultats des outils de plugin sont décrits dans [Documentation AutoJs6 > Plugins](https://supermonster003.github.io/AutoJs6-Documentation/#/plugins); plus d'informations sur la [page du projet]({{ repo_url }})."
 }

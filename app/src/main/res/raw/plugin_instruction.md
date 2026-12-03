@@ -65,4 +65,4 @@ ZIP and 7Z encryption protects the file contents, while the file names inside th
 
 Open a standard split ZIP from its final `.zip`, a WinRAR set from its first `partN.rar` and a numbered set from its `.001` file; all volumes must be in the same folder.
 
-All parameters and results of the plugin tools are described in [AutoJs6 docs > Plugins](https://docs.autojs6.com/#/plugins); more information is on the [project page](https://github.com/SuperMonster003/AutoJs6-Plugin-Three-Stack-Archive).
+All parameters and results of the plugin tools are described in [AutoJs6 docs > Plugins](https://supermonster003.github.io/AutoJs6-Documentation/#/plugins); more information is on the [project page](https://github.com/SuperMonster003/AutoJs6-Plugin-Three-Stack-Archive).

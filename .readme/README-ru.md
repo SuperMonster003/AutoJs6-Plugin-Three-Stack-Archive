@@ -173,7 +173,7 @@ Release-сборка:
 ### Ссылки
 
 - Политика безопасности: [SECURITY.md](https://github.com/SuperMonster003/AutoJs6-Plugin-Three-Stack-Archive/blob/master/SECURITY.md)
-- Документация AutoJs6: https://docs.autojs6.com
+- Документация AutoJs6: https://supermonster003.github.io/AutoJs6-Documentation
 - Уведомления о стороннем ПО: [THIRD_PARTY_NOTICES.md](https://github.com/SuperMonster003/AutoJs6-Plugin-Three-Stack-Archive/blob/master/THIRD_PARTY_NOTICES.md)
 - Android Storage Access Framework: https://developer.android.com/guide/topics/providers/document-provider
 

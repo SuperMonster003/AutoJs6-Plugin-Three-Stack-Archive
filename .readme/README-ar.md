@@ -173,7 +173,7 @@ _2026/11/20_
 ### الروابط
 
 - سياسة الأمان: [SECURITY.md](https://github.com/SuperMonster003/AutoJs6-Plugin-Three-Stack-Archive/blob/master/SECURITY.md)
-- توثيق AutoJs6: https://docs.autojs6.com
+- توثيق AutoJs6: https://supermonster003.github.io/AutoJs6-Documentation
 - إشعارات البرامج الخارجية: [THIRD_PARTY_NOTICES.md](https://github.com/SuperMonster003/AutoJs6-Plugin-Three-Stack-Archive/blob/master/THIRD_PARTY_NOTICES.md)
 - Android Storage Access Framework: https://developer.android.com/guide/topics/providers/document-provider
 

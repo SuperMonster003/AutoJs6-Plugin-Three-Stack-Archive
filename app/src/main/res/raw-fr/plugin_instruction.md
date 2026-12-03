@@ -65,4 +65,4 @@ Le chiffrement ZIP et 7Z protège le contenu des fichiers, mais leurs noms reste
 
 Ouvrez un ZIP découpé standard depuis son `.zip` final, un ensemble WinRAR depuis son premier `partN.rar` et un ensemble numéroté depuis son fichier `.001`; tous les volumes doivent se trouver dans le même dossier.
 
-Tous les paramètres et résultats des outils de plugin sont décrits dans [Documentation AutoJs6 > Plugins](https://docs.autojs6.com/#/plugins); plus d'informations sur la [page du projet](https://github.com/SuperMonster003/AutoJs6-Plugin-Three-Stack-Archive).
+Tous les paramètres et résultats des outils de plugin sont décrits dans [Documentation AutoJs6 > Plugins](https://supermonster003.github.io/AutoJs6-Documentation/#/plugins); plus d'informations sur la [page du projet](https://github.com/SuperMonster003/AutoJs6-Plugin-Three-Stack-Archive).

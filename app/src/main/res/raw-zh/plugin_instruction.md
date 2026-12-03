@@ -65,4 +65,4 @@ ZIP 与 7Z 加密的是文件内容, 档案中的文件名仍然可见, 因此�
 
 标准分卷 ZIP 从最后的 `.zip` 打开, WinRAR 分卷从第一个 `partN.rar` 打开, 编号分卷从 `.001` 打开; 全部分卷须放在同一个文件夹中.
 
-插件工具的全部参数与返回值见 [AutoJs6 文档 > 插件](https://docs.autojs6.com/#/plugins), 其他说明见 [项目主页](https://github.com/SuperMonster003/AutoJs6-Plugin-Three-Stack-Archive).
+插件工具的全部参数与返回值见 [AutoJs6 文档 > 插件](https://supermonster003.github.io/AutoJs6-Documentation/#/plugins), 其他说明见 [项目主页](https://github.com/SuperMonster003/AutoJs6-Plugin-Three-Stack-Archive).

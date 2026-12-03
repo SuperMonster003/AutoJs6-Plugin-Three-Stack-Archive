@@ -159,5 +159,5 @@
       "a": "Open a standard split ZIP from its final `.zip`, a WinRAR set from its first `partN.rar` and a numbered set from its `.001` file; all volumes must be in the same folder."
     }
   ],
-  "instruction_p_more": "All parameters and results of the plugin tools are described in [AutoJs6 docs > Plugins](https://docs.autojs6.com/#/plugins); more information is on the [project page]({{ repo_url }})."
+  "instruction_p_more": "All parameters and results of the plugin tools are described in [AutoJs6 docs > Plugins](https://supermonster003.github.io/AutoJs6-Documentation/#/plugins); more information is on the [project page]({{ repo_url }})."
 }

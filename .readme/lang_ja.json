@@ -159,5 +159,5 @@
       "a": "標準の分割 ZIP は最後の `.zip` から, WinRAR のセットは最初の `partN.rar` から, 番号付きのセットは `.001` ファイルから開きます. すべてのボリュームを同じフォルダーに置く必要があります."
     }
   ],
-  "instruction_p_more": "プラグインツールのすべての引数と戻り値は [AutoJs6 ドキュメント > プラグイン](https://docs.autojs6.com/#/plugins) を, その他の情報は [プロジェクトページ]({{ repo_url }}) を参照してください."
+  "instruction_p_more": "プラグインツールのすべての引数と戻り値は [AutoJs6 ドキュメント > プラグイン](https://supermonster003.github.io/AutoJs6-Documentation/#/plugins) を, その他の情報は [プロジェクトページ]({{ repo_url }}) を参照してください."
 }

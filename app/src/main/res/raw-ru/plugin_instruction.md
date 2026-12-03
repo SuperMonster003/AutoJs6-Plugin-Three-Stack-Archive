@@ -65,4 +65,4 @@ console.log(extracted.result.filesExtracted, extracted.result.kept);
 
 Стандартный многотомный ZIP открывайте с последнего файла `.zip`, набор WinRAR - с первого `partN.rar`, нумерованный набор - с файла `.001`; все тома должны лежать в одной папке.
 
-Все параметры и результаты инструментов плагина описаны в [документации AutoJs6 > Плагины](https://docs.autojs6.com/#/plugins), остальные сведения - на [странице проекта](https://github.com/SuperMonster003/AutoJs6-Plugin-Three-Stack-Archive).
+Все параметры и результаты инструментов плагина описаны в [документации AutoJs6 > Плагины](https://supermonster003.github.io/AutoJs6-Documentation/#/plugins), остальные сведения - на [странице проекта](https://github.com/SuperMonster003/AutoJs6-Plugin-Three-Stack-Archive).

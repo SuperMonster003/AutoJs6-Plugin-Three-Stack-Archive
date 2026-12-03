@@ -65,4 +65,4 @@ console.log(extracted.result.filesExtracted, extracted.result.kept);
 
 افتح ملف ZIP المجزأ القياسي من ملف `.zip` الأخير, ومجموعة WinRAR من أول `partN.rar`, والمجموعة المرقمة من ملف `.001`; ويجب أن تكون جميع الأجزاء في المجلد نفسه.
 
-تجد جميع معاملات أدوات الإضافة ونتائجها في [وثائق AutoJs6 > الإضافات](https://docs.autojs6.com/#/plugins), ومزيدًا من المعلومات في [صفحة المشروع](https://github.com/SuperMonster003/AutoJs6-Plugin-Three-Stack-Archive).
+تجد جميع معاملات أدوات الإضافة ونتائجها في [وثائق AutoJs6 > الإضافات](https://supermonster003.github.io/AutoJs6-Documentation/#/plugins), ومزيدًا من المعلومات في [صفحة المشروع](https://github.com/SuperMonster003/AutoJs6-Plugin-Three-Stack-Archive).
