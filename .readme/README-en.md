@@ -125,7 +125,7 @@ Explorer Action v18 keeps the previous archive only in host-private durable stor
 
 ### Roadmap
 
-Native browsing, extraction, creation, archive mutation, previous-version restore, and durable source recovery are complete without changing the ordinary file-manager layout. Unchecked Roadmap items are future optional protocol, backend, or edge-case enhancements and are not current features.
+Native browsing, extraction, creation, archive mutation, previous-version restore, and durable source recovery are complete without changing the ordinary file-manager layout. The optional protocol, backend, and edge-case enhancements left unchecked in the Roadmap were not implemented.
 
 - [ROADMAP.md](https://github.com/SuperMonster003/AutoJs6-Plugin-Three-Stack-Archive/blob/master/ROADMAP.md)
 

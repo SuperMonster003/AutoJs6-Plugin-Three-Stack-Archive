@@ -125,7 +125,7 @@ Explorer Action v18은 이전 압축 파일을 호스트 비공개 영구 저장
 
 ### Roadmap
 
-기본 탐색, 풀기, 만들기, 압축 파일 변경, 이전 버전 복원 및 영구 원본 복구는 일반 파일 관리자 레이아웃을 바꾸지 않고 완료되었습니다. Roadmap의 미체크 항목은 향후 선택적 프로토콜, 백엔드 또는 경계 사례 개선이며 현재 기능이 아닙니다.
+기본 탐색, 풀기, 만들기, 압축 파일 변경, 이전 버전 복원 및 영구 원본 복구는 일반 파일 관리자 레이아웃을 바꾸지 않고 완료되었습니다. Roadmap에서 체크되지 않은 선택적 프로토콜, 백엔드 및 경계 사례 개선은 구현되지 않았습니다.
 
 - [ROADMAP.md](https://github.com/SuperMonster003/AutoJs6-Plugin-Three-Stack-Archive/blob/master/ROADMAP.md)
 

@@ -125,7 +125,7 @@ Explorer Action v18 conserve l'archive précédente uniquement dans le stockage 
 
 ### Roadmap
 
-La consultation, l'extraction, la création, la modification, la restauration de la version précédente et la récupération durable des sources sont terminées sans modifier la disposition ordinaire du gestionnaire de fichiers. Les éléments non cochés du Roadmap sont de futures améliorations facultatives de protocole, de moteur ou de cas limite, et non des fonctions actuelles.
+La consultation, l'extraction, la création, la modification, la restauration de la version précédente et la récupération durable des sources sont terminées sans modifier la disposition ordinaire du gestionnaire de fichiers. Les améliorations facultatives de protocole, de moteur et de cas limite non cochées dans le Roadmap n'ont pas été implémentées.
 
 - [ROADMAP.md](https://github.com/SuperMonster003/AutoJs6-Plugin-Three-Stack-Archive/blob/master/ROADMAP.md)
 

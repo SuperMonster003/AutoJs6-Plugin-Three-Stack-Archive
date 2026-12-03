@@ -125,7 +125,7 @@ Explorer Action v18 guarda el archivo anterior solo en almacenamiento privado y 
 
 ### Roadmap
 
-La exploración, extracción, creación, modificación, restauración de la versión anterior y recuperación persistente de fuentes están completas sin cambiar el diseño normal del gestor de archivos. Los elementos sin marcar del Roadmap son futuras mejoras opcionales de protocolo, motor o casos límite, no funciones actuales.
+La exploración, extracción, creación, modificación, restauración de la versión anterior y recuperación persistente de fuentes están completas sin cambiar el diseño normal del gestor de archivos. Las mejoras opcionales de protocolo, motor y casos límite sin marcar en el Roadmap no se implementaron.
 
 - [ROADMAP.md](https://github.com/SuperMonster003/AutoJs6-Plugin-Three-Stack-Archive/blob/master/ROADMAP.md)
 

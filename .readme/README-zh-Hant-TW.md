@@ -125,7 +125,7 @@ Explorer Action v18 只在宿主私有持久儲存中保留上一版壓縮檔案
 
 ### Roadmap
 
-宿主原生瀏覽、解壓縮、建立、壓縮檔修改、上一版本復原與持久來源復原均已完成, 且沒有改變普通檔案管理器版面. Roadmap 中未勾選的項目屬於後續可選協定、後端或邊界增強, 不代表目前功能.
+宿主原生瀏覽, 解壓縮, 建立, 壓縮檔修改, 上一版本復原與持久來源復原均已完成, 且沒有改變普通檔案管理器版面. Roadmap 中未勾選的可選協定, 後端與邊界增強沒有實作.
 
 - [ROADMAP.md](https://github.com/SuperMonster003/AutoJs6-Plugin-Three-Stack-Archive/blob/master/ROADMAP.md)
 
